@@ -77,24 +77,25 @@ const NEGOCIOS = [
     descripcion:"“Con fe y café todo se puede.” Café de especialidad, frappés, matcha y bebidas sin café.",
     imagen:"img/matuclub.jpg", logo:"#2b2e33",
     tipo:"pedido",
+    carrito:true,
     secciones:[
       {titulo:"Bebidas calientes", items:[
-        {n:"Americano",p:40},{n:"Latte",p:70},{n:"Latte de sabor",p:75},{n:"Capuchino",p:70},{n:"Chocolate",p:50}]},
+        {n:"Americano",p:40},{n:"Latte",m:"Latte caliente",p:70},{n:"Latte de sabor",m:"Latte de sabor caliente",p:75},{n:"Capuchino",p:70},{n:"Chocolate",p:50}]},
       {titulo:"Bebidas frías", items:[
-        {n:"Latte",p:70},{n:"Latte de sabor",p:75},{n:"White mokaccino",p:75},{n:"Mokaccino",p:75},
+        {n:"Latte",m:"Latte frío",p:70},{n:"Latte de sabor",m:"Latte de sabor frío",p:75},{n:"White mokaccino",p:75},{n:"Mokaccino",p:75},
         {n:"Dirty matcha",p:110},{n:"Latte churro",p:105},{n:"Latte lotus",p:105}]},
       {titulo:"Frappés", items:[
         {n:"Frappé taro",p:80},{n:"Frappé galleta",p:80},{n:"Frappé vainilla",p:80},{n:"Frappé matcha",p:80},
         {n:"Frappé capuchino",p:80},{n:"Frappé caramelo",p:80},{n:"Frappé mazapán",p:80}]},
       {titulo:"Espresso tonic", items:[
-        {n:"Clásico",p:70},{n:"Mango",p:75},{n:"Maracuyá",p:75},{n:"Manzana verde",p:75}]},
+        {n:"Clásico",m:"Espresso tonic clásico",p:70},{n:"Mango",m:"Espresso tonic mango",p:75},{n:"Maracuyá",m:"Espresso tonic maracuyá",p:75},{n:"Manzana verde",m:"Espresso tonic manzana verde",p:75}]},
       {titulo:"Sin café", items:[
         {n:"Matcha",p:85},{n:"Matcha sabor",p:90},{n:"Matcha frutos rojos",p:95},{n:"Matcha burberry",p:95},
         {n:"Chai",p:75},{n:"Chai de sabor",p:85},{n:"Taro",p:75}]},
       {titulo:"Extras", items:[
         {n:"Cold foam",p:15},{n:"Cold foam de sabor",p:20},{n:"Shot espresso",p:25},{n:"Leche de avena",p:15}]},
     ],
-    nota:"Sabores para lattes: vainilla, caramelo, crema irlandesa, tiramisú, avellana, coco.",
+    nota:"Sabores para lattes: vainilla, caramelo, crema irlandesa, tiramisú, avellana, coco. Dinos el sabor en el chat.",
     keywords:"cafe coffee latte frappe matcha chai americano capuchino bebida",
   },
   {
@@ -141,23 +142,34 @@ const NEGOCIOS = [
     descripcion:"Hamburguesas smash con carne premium y queso amarillo. “Don't worry, be happy.”",
     imagen:"img/happyburger.webp", logo:"#f5b21b",
     tipo:"pedido",
+    carrito:true,
     pendiente:"Falta horario y ubicación",
+    incluye:"Combo = hamburguesa + papas + refresco.",
     secciones:[
-      {titulo:"Hamburguesas", items:[
-        {n:"Smash Burger", d:"Carne + queso amarillo · Combo con papas y refresco $129", p:69},
-        {n:"Happy Burger", d:"Carne + queso amarillo + cebolla caramelizada · Combo $129", p:69},
-        {n:"American Burger", d:"Carne + queso amarillo + cebolla caramelizada + lechuga, jitomate, cebolla y pepinillos · Combo $139", p:79},
-        {n:"Chicken Burger", d:"Pollo + queso amarillo + lechuga, jitomate y cebolla · Combo $139", p:79},
-        {n:"Camarón Burger", d:"Camarón + queso amarillo + lechuga, jitomate y cebolla · Combo $185", p:125},
-        {n:"Monster Burger", d:"Doble carne + queso amarillo + tocino + lechuga, jitomate, cebolla y pepinillos · Combo $189", p:130}]},
+      {titulo:"Smash Burger", items:[
+        {n:"Sola", d:"Carne + queso amarillo", m:"Smash Burger sola", p:69},
+        {n:"En combo", m:"Smash Burger en combo", p:129}]},
+      {titulo:"Happy Burger", items:[
+        {n:"Sola", d:"Carne, queso amarillo y cebolla caramelizada", m:"Happy Burger sola", p:69},
+        {n:"En combo", m:"Happy Burger en combo", p:129}]},
+      {titulo:"American Burger", items:[
+        {n:"Sola", d:"Carne, queso, cebolla caramelizada, lechuga, jitomate, cebolla y pepinillos", m:"American Burger sola", p:79},
+        {n:"En combo", m:"American Burger en combo", p:139}]},
+      {titulo:"Chicken Burger", items:[
+        {n:"Sola", d:"Pollo, queso amarillo, lechuga, jitomate y cebolla", m:"Chicken Burger sola", p:79},
+        {n:"En combo", m:"Chicken Burger en combo", p:139}]},
+      {titulo:"Camarón Burger", items:[
+        {n:"Sola", d:"Camarón, queso amarillo, lechuga, jitomate y cebolla", m:"Camarón Burger sola", p:125},
+        {n:"En combo", m:"Camarón Burger en combo", p:185}]},
+      {titulo:"Monster Burger", items:[
+        {n:"Sola", d:"Doble carne, queso, tocino, lechuga, jitomate, cebolla y pepinillos", m:"Monster Burger sola", p:130},
+        {n:"En combo", m:"Monster Burger en combo", p:189}]},
       {titulo:"Para compartir", items:[
         {n:"Mundial Box", d:"4 smash burgers + 300 g de papas fritas + 260 g de aros de cebolla", p:350},
         {n:"Boneless Mundialistas", d:"1 kg de boneless + 2 porciones de papas (300 g)", p:350}]},
       {titulo:"Extras", items:[
-        {n:"Combo (papas + refresco)", d:"Precio según la hamburguesa"},
-        {n:"Cambiar refresco por malteada", p:40}]},
+        {n:"Cambiar refresco por malteada", d:"Solo en combos", p:40}]},
     ],
-    nota:"Indica en el chat si tu hamburguesa va sola o en combo.",
     keywords:"hamburguesa burger smash boneless papas aros cebolla malteada combo camaron pollo comida rapida",
   },
   {

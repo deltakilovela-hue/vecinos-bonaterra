@@ -164,13 +164,13 @@ Maquillaje profesional, peinados y uñas. Makeup artist & nails.
 ## Menú y precios
 ### Bebidas calientes
 - Americano — $40
-- Latte — $70
-- Latte de sabor — $75
+- Latte caliente — $70
+- Latte de sabor caliente — $75
 - Capuchino — $70
 - Chocolate — $50
 ### Bebidas frías
-- Latte — $70
-- Latte de sabor — $75
+- Latte frío — $70
+- Latte de sabor frío — $75
 - White mokaccino — $75
 - Mokaccino — $75
 - Dirty matcha — $110
@@ -185,10 +185,10 @@ Maquillaje profesional, peinados y uñas. Makeup artist & nails.
 - Frappé caramelo — $80
 - Frappé mazapán — $80
 ### Espresso tonic
-- Clásico — $70
-- Mango — $75
-- Maracuyá — $75
-- Manzana verde — $75
+- Espresso tonic clásico — $70
+- Espresso tonic mango — $75
+- Espresso tonic maracuyá — $75
+- Espresso tonic manzana verde — $75
 ### Sin café
 - Matcha — $85
 - Matcha sabor — $90
@@ -204,7 +204,7 @@ Maquillaje profesional, peinados y uñas. Makeup artist & nails.
 - Leche de avena — $15
 
 ## Notas
-Sabores para lattes: vainilla, caramelo, crema irlandesa, tiramisú, avellana, coco.
+Sabores para lattes: vainilla, caramelo, crema irlandesa, tiramisú, avellana, coco. Dinos el sabor en el chat.
 
 ## Cómo atender
 1. Confirmar productos y cantidades. Calcular el total solo con los precios de esta ficha.
@@ -345,22 +345,31 @@ Hamburguesas smash con carne premium y queso amarillo. “Don't worry, be happy.
 - Horario por confirmar.
 
 ## Menú y precios
-### Hamburguesas
-- Smash Burger — $69 (Carne + queso amarillo · Combo con papas y refresco $129)
-- Happy Burger — $69 (Carne + queso amarillo + cebolla caramelizada · Combo $129)
-- American Burger — $79 (Carne + queso amarillo + cebolla caramelizada + lechuga, jitomate, cebolla y pepinillos · Combo $139)
-- Chicken Burger — $79 (Pollo + queso amarillo + lechuga, jitomate y cebolla · Combo $139)
-- Camarón Burger — $125 (Camarón + queso amarillo + lechuga, jitomate y cebolla · Combo $185)
-- Monster Burger — $130 (Doble carne + queso amarillo + tocino + lechuga, jitomate, cebolla y pepinillos · Combo $189)
+### Smash Burger
+- Smash Burger sola — $69 (Carne + queso amarillo)
+- Smash Burger en combo — $129
+### Happy Burger
+- Happy Burger sola — $69 (Carne, queso amarillo y cebolla caramelizada)
+- Happy Burger en combo — $129
+### American Burger
+- American Burger sola — $79 (Carne, queso, cebolla caramelizada, lechuga, jitomate, cebolla y pepinillos)
+- American Burger en combo — $139
+### Chicken Burger
+- Chicken Burger sola — $79 (Pollo, queso amarillo, lechuga, jitomate y cebolla)
+- Chicken Burger en combo — $139
+### Camarón Burger
+- Camarón Burger sola — $125 (Camarón, queso amarillo, lechuga, jitomate y cebolla)
+- Camarón Burger en combo — $185
+### Monster Burger
+- Monster Burger sola — $130 (Doble carne, queso, tocino, lechuga, jitomate, cebolla y pepinillos)
+- Monster Burger en combo — $189
 ### Para compartir
 - Mundial Box — $350 (4 smash burgers + 300 g de papas fritas + 260 g de aros de cebolla)
 - Boneless Mundialistas — $350 (1 kg de boneless + 2 porciones de papas (300 g))
 ### Extras
-- Combo (papas + refresco) — precio por confirmar (Precio según la hamburguesa)
-- Cambiar refresco por malteada — $40
+- Cambiar refresco por malteada — $40 (Solo en combos)
 
-## Notas
-Indica en el chat si tu hamburguesa va sola o en combo.
+Combo = hamburguesa + papas + refresco.
 
 ## Datos por confirmar (no inventar)
 - Falta horario y ubicación
@@ -373,7 +382,9 @@ Indica en el chat si tu hamburguesa va sola o en combo.
 5. Mandar el resumen del pedido y pedir confirmación antes de enviarlo al negocio.
 
 ## Imágenes y enlaces para compartir
-- Tarjeta con menú/servicios y precios: https://bonaterra.deltakilo.com.mx/img/share/happy-burger.jpg
+- Tarjetas con menú y precios (2 imágenes, mandarlas en orden):
+  - https://bonaterra.deltakilo.com.mx/img/share/happy-burger.jpg
+  - https://bonaterra.deltakilo.com.mx/img/share/happy-burger-2.jpg
 - Enlace con vista previa (abre la ficha en la página): https://bonaterra.deltakilo.com.mx/n/happy-burger/
 
 ---

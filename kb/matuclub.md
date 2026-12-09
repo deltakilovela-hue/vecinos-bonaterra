@@ -13,13 +13,13 @@
 ## Menú y precios
 ### Bebidas calientes
 - Americano — $40
-- Latte — $70
-- Latte de sabor — $75
+- Latte caliente — $70
+- Latte de sabor caliente — $75
 - Capuchino — $70
 - Chocolate — $50
 ### Bebidas frías
-- Latte — $70
-- Latte de sabor — $75
+- Latte frío — $70
+- Latte de sabor frío — $75
 - White mokaccino — $75
 - Mokaccino — $75
 - Dirty matcha — $110
@@ -34,10 +34,10 @@
 - Frappé caramelo — $80
 - Frappé mazapán — $80
 ### Espresso tonic
-- Clásico — $70
-- Mango — $75
-- Maracuyá — $75
-- Manzana verde — $75
+- Espresso tonic clásico — $70
+- Espresso tonic mango — $75
+- Espresso tonic maracuyá — $75
+- Espresso tonic manzana verde — $75
 ### Sin café
 - Matcha — $85
 - Matcha sabor — $90
@@ -53,7 +53,7 @@
 - Leche de avena — $15
 
 ## Notas
-Sabores para lattes: vainilla, caramelo, crema irlandesa, tiramisú, avellana, coco.
+Sabores para lattes: vainilla, caramelo, crema irlandesa, tiramisú, avellana, coco. Dinos el sabor en el chat.
 
 ## Cómo atender
 1. Confirmar productos y cantidades. Calcular el total solo con los precios de esta ficha.
